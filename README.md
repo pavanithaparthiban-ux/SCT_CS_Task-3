@@ -1,5 +1,6 @@
 # SecurePass
 A Password Strength Checker based on criteria such as Length, Presence of Uppercase letters and Lowercase letters, Numbers and Special Characters built using HTML,CSS and JavaScript.
+
 🔐 SecurePass – Password Strength Checker
 
 A simple and user-friendly Password Strength Checker built using HTML, CSS, and JavaScript.
@@ -50,4 +51,4 @@ This project is developed for educational purposes. It is a basic password-stren
 
 👩‍💻 Developer
 
-Developed as part of a Cybersecurity Internship Task at skillCraft Technology
+Developed as part of a Cybersecurity Internship Task.
