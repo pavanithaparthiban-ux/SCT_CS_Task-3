@@ -38,8 +38,9 @@ SecurePass is a web-based application that analyzes password strength based on e
 
 1. Download or clone this repository.
 2. Open the project folder.
-3. Open "index.html" in a web browser.
-4. Enter a sample password and click Analyze Password.
+3. Open "index.html" in a web browser or using the live server link
+4. https://pavanithaparthiban-ux.github.io/SCT_CS_Task-3/
+5. Enter a sample password and click Analyze Password.
 
 🔒 Privacy
 
